@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+  <display-name>Femy - Calendario Menstrual</display-name>
+  <description>GA7-220501096-AA2-EV02 - Todos los módulos web</description>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <!-- BIENVENIDA -->
+  <servlet>
+    <servlet-name>BienvenidaServlet</servlet-name>
+    <servlet-class>com.femy.servlet.BienvenidaServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>BienvenidaServlet</servlet-name>
+    <url-pattern>/bienvenida</url-pattern>
+  </servlet-mapping>
+
+  <!-- REGISTRO -->
+  <servlet>
+    <servlet-name>RegistroServlet</servlet-name>
+    <servlet-class>com.femy.servlet.RegistroServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RegistroServlet</servlet-name>
+    <url-pattern>/registro</url-pattern>
+  </servlet-mapping>
+
+  <!-- RECUPERAR -->
+  <servlet>
+    <servlet-name>RecuperarServlet</servlet-name>
+    <servlet-class>com.femy.servlet.RecuperarServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RecuperarServlet</servlet-name>
+    <url-pattern>/recuperar</url-pattern>
+  </servlet-mapping>
+
+  <!-- INICIO / DASHBOARD -->
+  <servlet>
+    <servlet-name>InicioServlet</servlet-name>
+    <servlet-class>com.femy.servlet.InicioServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>InicioServlet</servlet-name>
+    <url-pattern>/inicio</url-pattern>
+  </servlet-mapping>
+
+  <!-- CALENDARIO -->
+  <servlet>
+    <servlet-name>CalendarioServlet</servlet-name>
+    <servlet-class>com.femy.servlet.CalendarioServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CalendarioServlet</servlet-name>
+    <url-pattern>/calendario</url-pattern>
+  </servlet-mapping>
+
+  <!-- CICLO (registrar inicio/fin periodo) -->
+  <servlet>
+    <servlet-name>CicloServlet</servlet-name>
+    <servlet-class>com.femy.servlet.CicloServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CicloServlet</servlet-name>
+    <url-pattern>/ciclo</url-pattern>
+  </servlet-mapping>
+
+  <!-- SÍNTOMAS -->
+  <servlet>
+    <servlet-name>SintomaServlet</servlet-name>
+    <servlet-class>com.femy.servlet.SintomaServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SintomaServlet</servlet-name>
+    <url-pattern>/sintoma</url-pattern>
+  </servlet-mapping>
+
+  <!-- AUTOCUIDADO -->
+  <servlet>
+    <servlet-name>AutocuidadoServlet</servlet-name>
+    <servlet-class>com.femy.servlet.AutocuidadoServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AutocuidadoServlet</servlet-name>
+    <url-pattern>/autocuidado</url-pattern>
+  </servlet-mapping>
+
+  <!-- ANÁLISIS -->
+  <servlet>
+    <servlet-name>AnalisisServlet</servlet-name>
+    <servlet-class>com.femy.servlet.AnalisisServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AnalisisServlet</servlet-name>
+    <url-pattern>/analisis</url-pattern>
+  </servlet-mapping>
+
+  <!-- AJUSTES -->
+  <servlet>
+    <servlet-name>AjustesServlet</servlet-name>
+    <servlet-class>com.femy.servlet.AjustesServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjustesServlet</servlet-name>
+    <url-pattern>/ajustes</url-pattern>
+  </servlet-mapping>
+
+  <!-- CERRAR SESIÓN -->
+  <servlet>
+    <servlet-name>CerrarSesionServlet</servlet-name>
+    <servlet-class>com.femy.servlet.CerrarSesionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CerrarSesionServlet</servlet-name>
+    <url-pattern>/cerrarSesion</url-pattern>
+  </servlet-mapping>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+  </session-config>
+
+  <error-page>
+    <error-code>404</error-code>
+    <location>/vistas/error.jsp</location>
+  </error-page>
+  <error-page>
+    <error-code>500</error-code>
+    <location>/vistas/error.jsp</location>
+  </error-page>
+
+</web-app>

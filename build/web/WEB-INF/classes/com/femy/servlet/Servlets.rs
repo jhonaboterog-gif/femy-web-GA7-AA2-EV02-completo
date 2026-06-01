@@ -1,0 +1,9 @@
+com.femy.servlet.CalendarioServlet
+com.femy.servlet.AnalisisServlet
+com.femy.servlet.AjustesServlet
+com.femy.servlet.RecuperarServlet
+com.femy.servlet.InicioServlet
+com.femy.servlet.SintomaServlet
+com.femy.servlet.AutocuidadoServlet
+com.femy.servlet.CicloServlet
+com.femy.servlet.CerrarSesionServlet
